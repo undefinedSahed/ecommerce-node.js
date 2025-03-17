@@ -1,0 +1,5 @@
+const sendEmailVerification = (token) => {
+    return `<div style=@font-face; text-align:center;font-family:poppins {src="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"}><h2 style=font-weight:700;font-size:32px>Email Verification for E-commerce by Sahed</h2><p>Welcome to the best E-commerce site E-commerce by Sahed<p>Please verify your email address by clicking the link below:</p><p>${token}</p><button style="padding:15px 45px;background-color:#00f;cursor:pointer;border:none;color:#fff">Verify Email</button><h5>Regarding</h5><img alt=unnamed src=https://i.ibb.co.com/JcD10GS/unnamed.png style="height:150px;width:150px;border-radius:50%;object-fit:cover;border:4px dotted #9e9eec"><p>Md. Sahed Rahman<p>CEO, E-commerce by Sahed</div>`
+}
+
+module.exports = sendEmailVerification;
